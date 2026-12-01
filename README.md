@@ -26,6 +26,8 @@ Play your own sounds in Discord voice calls with BetterDiscord.
 >
 > Future support will depend on whether BetterDiscord or another suitable integration becomes available. A rewrite of Soundboard alone would not resolve this dependency.
 >
+> [Discold Desktop](https://github.com/8ug8ird/Discold-Desktop) is a companion Windows project that preserves Discord’s Electron client with BetterDiscord support. Soundboard playback there still depends on Discord’s voice services accepting the preserved client.
+>
 > Soundboard has not been discontinued. Development continues for the current client, and this notice does not indicate a current compatibility issue.
 
 <br>
